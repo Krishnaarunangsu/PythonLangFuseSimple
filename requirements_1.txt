@@ -1,0 +1,20 @@
+# Core LangFuse and LangChain
+langfuse>=3.0.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+
+# Hugging Face and Transformers
+transformers>=4.42.0
+torch>=2.4.0
+accelerate>=0.33.0
+huggingface-hub>=0.24.0
+
+# For environment variables
+python-dotenv>=1.0.0
+
+# OpenAI-compatible approach (optional)
+openai>=1.35.0
+
+# Additional dependencies
+sentencepiece>=0.2.0
+protobuf>=4.25.0

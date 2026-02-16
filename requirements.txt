@@ -1,0 +1,22 @@
+# Core LangFuse and LangChain
+langfuse>=3.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0  # Explicitly add this
+langchain-community>=0.3.0
+
+# Hugging Face and Transformers
+transformers>=4.42.0
+torch>=2.4.0
+accelerate>=0.33.0  # For efficient model loading
+huggingface-hub>=0.24.0
+
+# For OpenAI-compatible local server approach (optional)
+openai>=1.35.0
+
+# Additional dependencies that might be needed
+sentencepiece>=0.2.0  # For some tokenizers
+protobuf>=4.25.0      # For some models
+bitsandbytes>=0.43.0  # For quantization (optional, if you need memory-efficient loading)
+scipy>=1.14.0         # Required for some transformers functionality
+
+python-dotenv>=1.0.0  # Add this if not present
